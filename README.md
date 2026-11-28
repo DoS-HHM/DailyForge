@@ -116,6 +116,22 @@ npm run dev
 
 Open `http://localhost:5173` in your browser.
 
+
+## 📸 Screenshots
+
+### 🔐 Signup Page
+![Signup Page](Screenshots/Signup.png)
+
+### 📊 Dashboard Overview
+![Dashboard](Screenshots/Dashboard.png)
+
+### 📋 Tasks Page
+![Tasks Page](Screenshots/Tasks.png)
+
+### 🗓️ Drag-and-Drop Routine Builder
+![Routine Builder](Screenshots/Routine.png)
+
+
 ## 🔐 Environment and Security Notes
 
 - Keep `.env` files out of version control. Do not commit database credentials, JWT secrets, or private keys.
