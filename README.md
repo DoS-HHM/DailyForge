@@ -110,6 +110,3 @@ DailyForge/
 - Keep environment variables and credentials in local `.env` files. Do not commit secrets to the repository.
 - The frontend and backend are installed and started separately.
 
-## Attribution
-
-This repository is based on the open-source [DailyForge project](https://github.com/aryandas2911/DailyForge). The original MIT license and copyright notice are retained in the `LICENSE` file.
