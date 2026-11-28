@@ -132,11 +132,3 @@ Open `http://localhost:5173` in your browser.
 | `frontend` | `npm run dev` | Start the Vite development server |
 | `frontend` | `npm run build` | Create a production build |
 | `frontend` | `npm run preview` | Preview the production build locally |
-
-## 📄 Project Origin and License
-
-This repository is based on **DailyForge**, an MIT-licensed project originally created by [Aryan Das](https://github.com/aryandas2911/DailyForge). Please retain the original `LICENSE` file and its copyright and permission notices when using or redistributing this code. Any additional changes made in this repository should be described separately.
-
----
-
-⭐ Thanks for checking out DailyForge!
